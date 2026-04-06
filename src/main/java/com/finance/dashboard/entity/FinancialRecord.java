@@ -17,7 +17,7 @@ public class FinancialRecord {
     private LocalDate date;
     private String notes;
 
-    // getters setters
+    // getters and setters
     public Long getId(){return id;}
     public void setId(Long id){this.id=id;}
     public double getAmount(){return amount;}
