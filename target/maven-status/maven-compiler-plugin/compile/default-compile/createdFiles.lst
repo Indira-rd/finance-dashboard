@@ -1,0 +1,10 @@
+com\finance\dashboard\entity\Role.class
+com\finance\dashboard\controller\FinancialController.class
+com\finance\dashboard\entity\User.class
+com\finance\dashboard\service\FinancialService.class
+com\finance\dashboard\entity\FinancialRecord.class
+com\finance\dashboard\service\UserService.class
+com\finance\dashboard\DashboardApplication.class
+com\finance\dashboard\repository\FinancialRecordRepository.class
+com\finance\dashboard\controller\UserController.class
+com\finance\dashboard\repository\UserRepository.class
